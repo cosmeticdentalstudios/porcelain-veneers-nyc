@@ -178,15 +178,15 @@ Yes. Patients can request a personalized estimate during a cosmetic dental consu
 - [Tribeca Dental Studio Veneers Pricing](https://www.tribecadentalstudio.com/dental-veneers-cost-tribeca-nyc/)
 - [SmileWorks NYC Veneers Pricing](https://www.smileworksnyc.com/blog/how-much-are-veneers-in-nyc/)
 
-## Repository Roadmap
+## Free Porcelain Veneers Cost Calculator
 
-- [x] Veneers pricing guide
-- [x] Per-tooth cost comparison
-- [x] Multiple veneers cost estimates
-- [x] Patient FAQs
-- [ ] Interactive veneers cost calculator
-- [ ] Downloadable treatment cost dataset
-- [ ] Patient consultation checklist
+Estimate the cost of porcelain veneers based on the number of teeth you want to treat.
+
+The interactive calculator uses published pricing from Dr. Victoria Veytsman, DDS at Cosmetic Dental Studios in Manhattan, NYC.
+
+[Use the Porcelain Veneers Cost Calculator](https://cosmeticdentalstudios.github.io/porcelain-veneers-nyc/)
+
+All calculations are educational estimates. Actual treatment costs may vary.
 
 ## Data Verification
 
